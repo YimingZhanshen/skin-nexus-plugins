@@ -1407,12 +1407,12 @@ html.azg-anim .grid figure:nth-child(8) { animation-delay: .28s; }
   body { background-attachment: scroll; } /* 移动端避免 fixed 背景重绘 */
 }
 
-/* ≤1100 整理换行：分组标题降为独占一行的小节标签，条目成行成组，
-   用户卡收进行尾——每行都成组，不再有孤行与错位 */
+/* ≤1100：dock 保持单行流动，分组标题只作行内小标签（曾让标题独占整行，
+   把 dock 切成三行、右侧留白），换行只发生在条目之间 */
 @media (max-width: 1100px) {
   .nav-title.nav-title {
-    flex-basis: 100%;
-    margin: 6px 0 2px;
+    flex: none;
+    margin: 0 2px 0 0;
     font-size: var(--fs-xs);
     letter-spacing: .04em;
     opacity: .75;
