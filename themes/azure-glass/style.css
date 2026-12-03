@@ -353,6 +353,21 @@ html { scrollbar-color: var(--line-strong) transparent; }
 .nav-item.nav-item.active::before { display: none; }
 .nav-item.nav-item .nav-ico { width: 16px; height: 16px; }
 
+/* ≥721 dock 态：dock 是一条连续胶囊带——分组盒退出排布（display:contents），
+   标题与账号卡退场（顶栏常驻昵称/退出，dock 里再来一份只是噪声）；换行按条目
+   自然流动，不会再出现「整组撑满一行、下一组被迫另起」留下的半排空行。
+   ≤720 抽屉是唯一导航面，那里标题与用户卡照旧保留。 */
+@media (min-width: 721px) {
+  .user-side .nav-group.nav-group { display: contents; }
+  .user-side .nav-title.nav-title { display: none; }
+  .user-side .user-chip.user-chip { display: none; }
+  .user-side.user-side { gap: 5px; }
+  .user-side .nav-item.nav-item { padding: 8px 12px; }
+  /* 管理入口钉在行尾（宽屏=同一行最右，换行后=末行最右），像设置齿轮位；
+     它不占用户条目的阅读动线，也不会在换行时落成左角的孤块 */
+  .user-side .nav-group + .nav-group .nav-item:first-of-type { margin-left: auto; }
+}
+
 .user-chip.user-chip {
   margin: 0 0 0 auto;
   padding: 4px 6px 4px 12px;
@@ -1407,17 +1422,11 @@ html.azg-anim .grid figure:nth-child(8) { animation-delay: .28s; }
   body { background-attachment: scroll; } /* 移动端避免 fixed 背景重绘 */
 }
 
-/* ≤1100：dock 保持单行流动，分组标题只作行内小标签（曾让标题独占整行，
-   把 dock 切成三行、右侧留白），换行只发生在条目之间 */
+/* ≤1100：条目再紧一档，常见条目集在 1080 宽内仍排成一行；放不下时按条目
+   自然换行（dock 是单一流，不会留下半排空行） */
 @media (max-width: 1100px) {
-  .nav-title.nav-title {
-    flex: none;
-    margin: 0 2px 0 0;
-    font-size: var(--fs-xs);
-    letter-spacing: .04em;
-    opacity: .75;
-  }
-  .user-side.user-side .user-chip { margin-left: auto; }
+  .user-side.user-side { padding: 7px 10px; gap: 4px; }
+  .user-side .nav-item.nav-item { padding: 8px 10px; }
 }
 
 /* ≤720 菜单抽屉（宿主出机制，这里出皮）：汉堡钮玻璃胶囊，
