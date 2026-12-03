@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-14T20:19:41Z",
-  "expiresAt": "2027-02-12T20:19:41Z",
+  "generatedAt": "2026-12-03T09:08:00Z",
+  "expiresAt": "2027-03-03T09:08:00Z",
   "keyId": "theme-market-2026-11",
   "packages": [
     {
       "name": "azure-glass",
-      "version": "4.0.4",
+      "version": "4.0.5",
       "title": {
         "zh-CN": "晴空琉璃"
       },
@@ -16,9 +16,9 @@
       "author": "YMZS (YimingZhanshen)",
       "minServer": "\u003e=0.1",
       "dist": {
-        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/azure-glass-4.0.4.zip",
-        "size": 16579,
-        "sha256": "bdccf82e0d73d8dc2c387de19ababd580d2d5e7185b85e1ee0eb765eee675d2a"
+        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/azure-glass-4.0.5.zip",
+        "size": 16576,
+        "sha256": "6199b1529bbb73cd9e1cefa982814b4ca58189685e7aafe148182888ec5f01ba"
       }
     },
     {
@@ -56,5 +56,5 @@
       }
     }
   ],
-  "signature": "tpSyhp3YWmK+5eaq5yn8uyGvhReqde04m9NYpzburyCpcr8HF17xRC/BdcjMM9WX+Rbev344MEWX6jJc+pn6Dw=="
+  "signature": "mfo47ztbsDsGV+b3l10d1dBCS/6+5RPZEvq6XABaJBAUGPigUT7tScI6xXO6h1YiZqIbH+jNybT4fVNEy7ZTDA=="
 }
