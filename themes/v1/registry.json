@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T09:08:00Z",
-  "expiresAt": "2027-03-03T09:08:00Z",
+  "generatedAt": "2026-12-03T09:09:25Z",
+  "expiresAt": "2027-03-03T09:09:25Z",
   "keyId": "theme-market-2026-11",
   "packages": [
     {
@@ -56,5 +56,5 @@
       }
     }
   ],
-  "signature": "mfo47ztbsDsGV+b3l10d1dBCS/6+5RPZEvq6XABaJBAUGPigUT7tScI6xXO6h1YiZqIbH+jNybT4fVNEy7ZTDA=="
+  "signature": "wFljluTbyGjsKnRzDfSSFp5B2W7DLP6Y/QJG///kVZH9rzBMsAUd/N+1j3bsaD7TrfA3EFRYldOcwRbIGxKOCQ=="
 }
