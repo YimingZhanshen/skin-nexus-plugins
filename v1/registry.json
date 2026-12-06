@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-02T08:09:44Z",
-  "expiresAt": "2027-01-31T08:09:44Z",
+  "generatedAt": "2026-12-06T07:04:37Z",
+  "expiresAt": "2027-03-06T07:04:37Z",
   "keyId": "market-2026-10",
   "packages": [
     {
@@ -249,7 +249,7 @@
     },
     {
       "name": "skin-importer",
-      "version": "1.1.1",
+      "version": "1.2.0",
       "title": {
         "en": "Skin Importer",
         "zh-CN": "皮肤导入"
@@ -275,11 +275,11 @@
         "ui:assets"
       ],
       "minServer": "\u003e=0.5.0",
-      "changelog": "1.1.1 — rebuild the player picker on every init so a re-announced host handshake cannot list the same character twice.",
+      "changelog": "1.2.0 — stop appending the source to imported display names; provenance is carried by the repost tag, source URL and detail link.",
       "dist": {
-        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/v1/artifacts/skin-importer-1.1.1.zip",
-        "size": 17910,
-        "sha256": "5acba8278878790c5e4eb7a1c57c618469724231717817c018b490fb2b79aeed"
+        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/v1/artifacts/skin-importer-1.2.0.zip",
+        "size": 17822,
+        "sha256": "240f3d2228ccdc2a651806915cfaac3c2b8f61053e50b1e5052728e571b26ead"
       }
     },
     {
@@ -336,5 +336,5 @@
       }
     }
   ],
-  "signature": "W7skiamIO8AqUHGLjXwwwF8FR0pHmqwdRjSrGoonYGPk4ldCoxL7s+Cz7XH0rJ79AHgb++BiALCMqHg1s4EBBw=="
+  "signature": "lJ5RpC7bsykmjekj62fhjjlXMhDodEIGhKbwzvl4GbTten4wxOCbLzz050Y00jHtT4ff+45aGHtiIUipIeu8CA=="
 }
