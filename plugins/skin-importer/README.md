@@ -10,7 +10,7 @@ texture to one of your characters.
   textures, honors the `slim` model, and imports them as private textures.
 - **Blessing URL**: accepts `https://<site>/skinlib/show/<tid>`, reads the
   public texture via the site's JSON `info` endpoint and raw texture endpoint,
-  and appends the source (`name · 来源 host#tid`) to the display name.
+  and records the source (repost tag, source URL, and a link in the details).
 - **Optional application**: select one of your characters to apply the
   imported skin/cape immediately.
 - **Admin batch**: crawl a Blessing site by like order over a page range,

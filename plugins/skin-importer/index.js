@@ -188,11 +188,7 @@ skin.route("POST", "/import/blessing", function (r) {
   var raw = skin.net.get(origin + "/textures/" + d.hash);
   if (!raw || raw.ok !== true) return fail(502, "import.texture_failed", "纹理下载失败");
   var host = origin.replace(/^https:\/\//, "");
-  var suffix = " · 来源 " + host + "#" + tid;
-  var baseName = String(d.name || ("皮肤 #" + tid));
-  var maxBase = MAX_DESC - suffix.length;
-  var desc = maxBase > 0 ? (baseName.slice(0, maxBase) + suffix) : suffix.slice(0, MAX_DESC);
-  desc = truncateDesc(desc);
+  var desc = truncateDesc(String(d.name || ("皮肤 #" + tid)));
   var showURL = origin + "/skinlib/show/" + tid;
   var got = importPNG(typ, model, desc, raw.data.bodyBase64, {
     detail: "来源：[" + host + "#" + tid + "](" + showURL + ")",
@@ -230,11 +226,8 @@ function sourceHost(origin) {
   return origin.replace(/^https:\/\//, "");
 }
 
-function batchDesc(name, host, tid) {
-  var suffix = " · 来源 " + host + "#" + tid;
-  var base = String(name || ("皮肤 #" + tid));
-  var max = MAX_DESC - suffix.length;
-  return truncateDesc(max > 0 ? base.slice(0, max) + suffix : suffix);
+function batchDesc(name, tid) {
+  return truncateDesc(String(name || ("皮肤 #" + tid)));
 }
 
 function netFailure(what, res) {
@@ -366,7 +359,7 @@ skin.jobs.register("blessing-import", function (job) {
           counts.skipped++; skin.store.kv.set(itemKey, "s");
         } else {
           var showURL = origin + "/skinlib/show/" + tid;
-          var up = skin.textures.uploadBase64(typ, model, batchDesc(d.name, host, tid), raw.data.bodyBase64, {
+          var up = skin.textures.uploadBase64(typ, model, batchDesc(d.name, tid), raw.data.bodyBase64, {
             detail: "来源：[" + host + "#" + tid + "](" + showURL + ")",
             source: "repost",
             sourceUrl: showURL
