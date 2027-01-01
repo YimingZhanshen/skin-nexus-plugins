@@ -1,60 +1,60 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T09:42:51Z",
-  "expiresAt": "2027-03-03T09:42:51Z",
+  "generatedAt": "2027-01-01T17:15:34Z",
+  "expiresAt": "2027-04-01T17:15:34Z",
   "keyId": "theme-market-2026-11",
   "packages": [
     {
       "name": "azure-glass",
-      "version": "4.0.6",
+      "version": "4.1.0",
       "title": {
         "zh-CN": "晴空琉璃"
       },
       "description": {
-        "zh-CN": "晴空琉璃 v4.0.6：用户 dock 收成一条连续胶囊带——分组盒退出排布（换行不再留下半排空行），dock 内去掉重复的分组小标题与账号卡（顶栏常驻昵称/退出），管理入口钉在行尾。v4.0.5：中宽 dock 分组标题不再独占整行。v4.0.4：按钮全族同盒——描边款吃主按钮盒子、宽窄屏等高，市场表安装/卸载不再一大一小。v4.0.3：细节精修——进入皮肤库按钮与统计带拉开呼吸、精选标题双行截断少锯齿、首屏纵深收紧。v4.0.2：窄屏导航重做——中屏整理换行（分组小节标签、条目成组），手机菜单抽屉（一次点击见全列表、44px 命中区）。v4.0.1：修掉三处色带分割——hero 辉光/雾层/远山的裁切边全部渐融化（大气透视），全页色调连续。v4.0「薄光」：在 v3.3 的通透底子上加一层会呼吸的光——首屏天光扫过、祥云双层慢漂、山峦随滚动错落，统计数字缓起，明暗切换如昼夜交替。动效只走 transform/opacity 与单曲线族，高频界面零循环，减少动效偏好下全静。同批修掉统计卡压按钮、圆角归令牌刻度、中宽导航换行不截断。"
+        "zh-CN": "晴空琉璃 v4.1.0：适配 V4 外壳——房间标签用主色蓝短线（.rooms-ink）、手机底栏回到薄天空玻璃（.dock），旧 .user-side 顶部 dock 规则随 V4 退场。v4.0.6：用户 dock 收成一条连续胶囊带——分组盒退出排布（换行不再留下半排空行），dock 内去掉重复的分组小标题与账号卡（顶栏常驻昵称/退出），管理入口钉在行尾。v4.0.5：中宽 dock 分组标题不再独占整行。v4.0.4：按钮全族同盒——描边款吃主按钮盒子、宽窄屏等高，市场表安装/卸载不再一大一小。v4.0.3：细节精修——进入皮肤库按钮与统计带拉开呼吸、精选标题双行截断少锯齿、首屏纵深收紧。v4.0.2：窄屏导航重做——中屏整理换行（分组小节标签、条目成组），手机菜单抽屉（一次点击见全列表、44px 命中区）。v4.0.1：修掉三处色带分割——hero 辉光/雾层/远山的裁切边全部渐融化（大气透视），全页色调连续。v4.0「薄光」：在 v3.3 的通透底子上加一层会呼吸的光——首屏天光扫过、祥云双层慢漂、山峦随滚动错落，统计数字缓起，明暗切换如昼夜交替。动效只走 transform/opacity 与单曲线族，高频界面零循环，减少动效偏好下全静。同批修掉统计卡压按钮、圆角归令牌刻度、中宽导航换行不截断。"
       },
       "author": "YMZS (YimingZhanshen)",
       "minServer": "\u003e=0.1",
       "dist": {
-        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/azure-glass-4.0.6.zip",
-        "size": 17153,
-        "sha256": "f2ee73010c95831e1beead7c32fb4ffbffa79d6a67f2cdf65f173b1c460b422a"
+        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/azure-glass-4.1.0.zip",
+        "size": 17450,
+        "sha256": "2d3d171ef3d7463a56818f2488e00cff033e4f9428dcd5c7ec234e8f67db3f7e"
       }
     },
     {
       "name": "ember-forge",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": {
         "zh-CN": "熔火锻造"
       },
       "description": {
-        "zh-CN": "暗夜熔炉风：暖炭黑底 + 熔金琥珀主色 + 像素网格微光，大屏宽幅大气、移动端触控友好，纯 CSS 零构建零外链。"
+        "zh-CN": "v1.1.0 适配 V4 外壳：房间标签琥珀短线、手机底栏熔金选中与琥珀上传键。暗夜熔炉风：暖炭黑底 + 熔金琥珀主色 + 像素网格微光，大屏宽幅大气、移动端触控友好，纯 CSS 零构建零外链。"
       },
       "author": "SkinNexus Theme Lab",
       "minServer": "\u003e=0.1",
       "dist": {
-        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/ember-forge-1.0.0.zip",
-        "size": 7596,
-        "sha256": "a9126148142e6ade95cf2e4d081fb25f33170b41df0089f96b021237d963f553"
+        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/ember-forge-1.1.0.zip",
+        "size": 8102,
+        "sha256": "c4ea53cd9ab681ecef99e319257a4c4e9c3e063b893832fd275a4921e1e717bb"
       }
     },
     {
       "name": "verdigris-atelier",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": {
         "zh-CN": "铜绿工坊"
       },
       "description": {
-        "zh-CN": "以 Minecraft 铜块氧化的铜锈青绿为主色、赤陶铜橙点睛的深板岩工坊风主题；默认暗色，随系统自动切换浅色「白桦纸」模式，全部图形由 CSS 渐变与像素网格绘制，零外部资源。"
+        "zh-CN": "v1.1.0 适配 V4 外壳：房间标签铜橙选中与铜绿→铜橙滑动短线、底栏随天色换值。以 Minecraft 铜块氧化的铜锈青绿为主色、赤陶铜橙点睛的深板岩工坊风主题；默认暗色，随系统自动切换浅色「白桦纸」模式，全部图形由 CSS 渐变与像素网格绘制，零外部资源。"
       },
       "author": "SkinNexus Theme Lab",
       "minServer": "\u003e=0.1",
       "dist": {
-        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/verdigris-atelier-1.0.0.zip",
-        "size": 7425,
-        "sha256": "c00249d673a05a9d7d9cc3b83d1decbc89f6fb8178e0deaf76e8fb927b2bc95f"
+        "url": "https://yimingzhanshen.github.io/skin-nexus-plugins/themes/v1/artifacts/verdigris-atelier-1.1.0.zip",
+        "size": 7948,
+        "sha256": "8f7b2c50914b05bfdcb4da92a654f192eee4fd71197acb3acade6c39ee10f548"
       }
     }
   ],
-  "signature": "FOWnayM60+0LjiIAWgbiBNNk4B4nkFvjAPFLLR1CGCFFDU65nlskDbemNbpvgI0Fud7v3O+QX70nDYPrxBiDAw=="
+  "signature": "TD8Qh/2+A6ZHfcM+dkuKQECfR1VYK0e4v4KsYgFNmi/Xn9st3EXqyIvzGejvDCZWD986nas14F55bV9iPxeNDw=="
 }
