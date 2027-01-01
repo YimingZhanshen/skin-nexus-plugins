@@ -683,3 +683,21 @@ footer a { color: var(--accent); }
   border-bottom: 1px solid var(--ember-line);
 }
 .auth-scene { background: linear-gradient(165deg, #241d16, var(--panel) 75%); }
+
+/* ---------- 18. V4 外壳适配：房间标签（.rooms）与手机底栏（.dock） ----------
+   V4 用页面标题位的 .room-tab 房间标签替掉了旧的 .user-side 侧栏与 .nav-group；
+   §8 的 .user-side/.nav-group/.nav-title 已随宿主退场（.nav-item 仍服务管理面板，保留）。
+   这里给房间标签与底栏上熔金：未选余烬灰、选中的字与短线为炉火暖橙。 */
+.room-tab.room-tab { color: var(--text-dim); font-weight: 600; letter-spacing: .3px; }
+.room-tab.room-tab:hover { color: var(--text); }
+.room-tab.room-tab.active { color: #ffc290; }
+.room-tab.sep::before { opacity: 1; background: var(--ember-line); }
+.topnav a::after { background: linear-gradient(90deg, #ffab5e, var(--accent)); }
+.rooms-ink.rooms-ink { height: 3px; background: linear-gradient(90deg, #ffab5e, var(--accent)); box-shadow: 0 0 14px -2px rgba(255, 145, 66, .55); }
+@media (max-width: 760px) {
+  .dock { background: linear-gradient(180deg, rgba(30, 26, 21, .96), rgba(20, 18, 16, .98)); border-top-color: var(--border); }
+  .dock-item { color: var(--text-dim); font-weight: 600; letter-spacing: .3px; }
+  .dock-item[aria-current] { color: var(--accent); box-shadow: inset 0 3px 0 var(--accent); }
+  .dock-item.mid { border-radius: 12px; background-color: var(--accent); background-image: linear-gradient(180deg, #ffab5e, var(--accent)); color: var(--ink); }
+  .dock-item.mid[aria-current] { color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+}

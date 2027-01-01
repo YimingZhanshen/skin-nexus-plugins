@@ -384,105 +384,6 @@ html { scrollbar-color: var(--line-strong) transparent; }
 .user-chip .who { font-size: var(--fs-xs); color: var(--muted); max-width: 160px; }
 .user-chip.user-chip button { min-height: 28px; padding: 2px 12px; font-size: var(--fs-xs); }
 
-/* ────────── §5 管理面板：同款顶部 dock ────────── */
-.admin-shell.admin-shell {
-  flex-direction: column;
-  align-items: stretch;
-  gap: 16px;
-}
-.admin-main.admin-main { width: 100%; flex: none; }
-
-.admin-side.admin-side {
-  position: sticky;
-  top: calc(var(--topbar-h, 56px) + 10px);
-  z-index: 30;
-  min-width: 0;
-  width: 100%;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scrollbar-width: none;
-  padding: 8px 16px;
-  border-radius: var(--az-r-l);
-  background: var(--az-glass);
-  -webkit-backdrop-filter: var(--az-blur);
-  backdrop-filter: var(--az-blur);
-  border: 1px solid var(--az-rim);
-  box-shadow: var(--az-el-2);
-}
-.admin-side.admin-side::-webkit-scrollbar { display: none; }
-.admin-side.admin-side::before { content: none; }
-/* 双类压过 .card > h2 的渐变标题（同为单类时后者在后，会赢） */
-.admin-side.admin-side h2 {
-  flex: none;
-  margin: 0;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  letter-spacing: normal;
-  color: var(--muted);
-}
-/* token 兜底行排到最右、保持紧凑，别把 dock 撑成两行 */
-.admin-side .admin-token {
-  order: 3;
-  flex: 0 1 240px;
-  min-width: 150px;
-  margin-left: auto;
-  gap: 6px;
-}
-.admin-side .admin-token input { min-height: 32px; padding-block: 3px; font-size: var(--fs-s); }
-.admin-side .admin-token button {
-  flex: none;
-  min-height: 32px;
-  padding: 2px 12px;
-  font-size: var(--fs-xs);
-  box-shadow: none;
-}
-
-.admin-nav.admin-nav {
-  order: 2;
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
-  gap: 6px;
-  margin: 0;
-}
-.admin-nav-item.admin-nav-item {
-  width: auto;
-  min-height: 32px;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 14px;
-  border-radius: var(--az-r-m);
-  border: 1px solid transparent;
-  background: transparent;
-  color: var(--muted);
-  font-size: var(--fs-s);
-  font-weight: 600;
-  white-space: nowrap;
-  text-align: left;
-  box-shadow: none;
-  transform: none;
-  filter: none;
-  transition: background var(--az-t-1) var(--az-ease), color var(--az-t-1) var(--az-ease);
-}
-.admin-nav-item.admin-nav-item:hover {
-  background: var(--accent-wash);
-  color: var(--accent);
-  box-shadow: none;
-  transform: none;
-  filter: none;
-}
-.admin-nav-item.admin-nav-item.active {
-  background: var(--cinnabar);
-  border-color: transparent;
-  color: var(--on-cinnabar);
-}
-.admin-nav-item.admin-nav-item.active::before { display: none; }
-
 /* ────────── §6 卡片：大圆角面 + 渐变发丝线（签名元素）────────── */
 .card {
   position: relative;
@@ -1386,7 +1287,7 @@ html.azg-anim .grid figure:nth-child(8) { animation-delay: .28s; }
   .container { padding: 20px 20px 40px; }
   .auth-split { gap: 16px; }
   .hero h1 { letter-spacing: -.02em; }
-  .admin-side .admin-token { flex-basis: 160px; }
+
 }
 
 @media (max-width: 720px) {
@@ -1404,8 +1305,8 @@ html.azg-anim .grid figure:nth-child(8) { animation-delay: .28s; }
   .nav-item.nav-item { padding: 8px 12px; min-height: 36px; }
   .user-chip.user-chip { margin-left: 8px; }
 
-  .admin-side.admin-side { top: calc(var(--topbar-h, 56px) + 8px); padding: 6px 10px; gap: 8px; }
-  .admin-side .admin-token { flex-basis: 140px; }
+
+
 
   .hero { padding-top: 52px; padding-bottom: 64px; }
   .stats div { padding: 16px 8px; }
@@ -1573,4 +1474,24 @@ html.azg-anim .feat .grid figure:nth-child(8) { animation-delay: .28s; }
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+/* ────────── §19 V4 外壳适配：房间标签（.rooms）与手机底栏（.dock） ──────────
+   V4 把用户侧栏与旧 .user-side 顶部 dock 换成了页面标题位的房间标签：选中态＝
+   文字加深 + 一根滑动短线（.rooms-ink）；≤760px 出现手机底栏 .dock。
+   §4 里给 .user-side/.user-chip/.nav-group/.nav-title 的规则随宿主退场；
+   V4 管理面板自带 210px 侧栏（scoped），旧「管理面板顶部 dock」整段已移除，
+   侧栏里的导航按钮直接吃 §4 的 .nav-item 胶囊皮。这里只把颜色与薄玻璃
+   还给晴空琉璃：房间短线用主色蓝（--cinnabar），底栏回到 --az-glass-strong。 */
+.room-tab.room-tab { color: var(--muted); font-weight: 600; letter-spacing: .01em; }
+.room-tab.room-tab:hover { color: var(--moon); }
+.room-tab.room-tab.active { color: var(--moon); }
+.room-tab.sep::before { opacity: .8; background: var(--line-strong); }
+.topnav a::after { background: var(--cinnabar); }
+.rooms-ink.rooms-ink { height: 3px; background: var(--cinnabar); box-shadow: 0 2px 8px -2px var(--ring-cinnabar); }
+@media (max-width: 760px) {
+  .dock { background: var(--az-glass-strong); border-top-color: var(--line); box-shadow: 0 -10px 28px -22px rgba(15, 23, 42, .35); }
+  .dock-item { color: var(--muted); font-weight: 600; }
+  .dock-item[aria-current] { color: var(--cinnabar); box-shadow: inset 0 3px 0 var(--cinnabar); }
+  .dock-item.mid { background-color: var(--cinnabar); color: var(--on-cinnabar); border-radius: var(--az-r-m); }
+  .dock-item.mid[aria-current] { color: var(--on-cinnabar); box-shadow: inset 0 0 0 2px var(--on-cinnabar); }
 }
