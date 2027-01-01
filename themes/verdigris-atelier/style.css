@@ -714,3 +714,21 @@ footer a:hover { text-decoration: underline; }
     --hover-wash: rgba(11, 111, 86, .05);
   }
 }
+
+/* ---------- 18. V4 外壳适配：房间标签（.rooms）与手机底栏（.dock） ----------
+   V4 用页面标题位的 .room-tab 房间标签替掉了旧的 .user-side 侧栏与 .nav-group；
+   §12 的 .nav-title/.nav-item 仍有管理面板在用，保留。
+   这里给房间标签与底栏上铜绿：未选石板灰、选中铜橙（--copper），
+   滑动短线从铜绿渐变到铜橙；随「白桦纸」浅色模式自动换值，因为全部走令牌。 */
+.room-tab.room-tab { color: var(--muted); font-weight: 600; }
+.room-tab.room-tab:hover { color: var(--text); }
+.room-tab.room-tab.active { color: var(--copper); }
+.room-tab.sep::before { opacity: 1; background: var(--border-strong); }
+.rooms-ink.rooms-ink { height: 3px; background: linear-gradient(90deg, var(--accent), var(--copper)); }
+@media (max-width: 760px) {
+  .dock { background: var(--panel); border-top-color: var(--border-strong); }
+  .dock-item { color: var(--muted); font-weight: 600; }
+  .dock-item[aria-current] { color: var(--accent); box-shadow: inset 0 3px 0 var(--accent); }
+  .dock-item.mid { border-radius: 12px; background-color: var(--accent); background-image: none; color: var(--on-accent); }
+  .dock-item.mid[aria-current] { color: var(--on-accent); box-shadow: inset 0 0 0 2px var(--on-accent); }
+}

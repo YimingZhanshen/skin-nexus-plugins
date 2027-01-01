@@ -1,9 +1,9 @@
 {
   "id": "ember-forge",
   "name": "熔火锻造",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "SkinNexus Theme Lab",
-  "description": "暗夜熔炉风：暖炭黑底 + 熔金琥珀主色 + 像素网格微光，大屏宽幅大气、移动端触控友好，纯 CSS 零构建零外链。",
+  "description": "v1.1.0 适配 V4 外壳：房间标签琥珀短线、手机底栏熔金选中与琥珀上传键。暗夜熔炉风：暖炭黑底 + 熔金琥珀主色 + 像素网格微光，大屏宽幅大气、移动端触控友好，纯 CSS 零构建零外链。",
   "inject": {
     "css": ["style.css"],
     "js": []
